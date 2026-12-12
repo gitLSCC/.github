@@ -7,7 +7,7 @@
 
 **Tecnológico de Monterrey · Campus Guadalajara**
 
-El LSCC impulsa la investigación aplicada para enfrentar retos ambientales de la región. Colabora con la academia, el sector productivo, los gobiernos y la sociedad civil para desarrollar y evaluar soluciones de sostenibilidad.
+El Laboratorio de Sostenibilidad y Cambio Climático (LSCC) impulsa la investigación aplicada para enfrentar retos ambientales de la región. Colabora con la academia, el sector productivo, los gobiernos y la sociedad civil para desarrollar y evaluar soluciones de sostenibilidad.
 
 ## Áreas de trabajo
 
@@ -15,8 +15,17 @@ El LSCC impulsa la investigación aplicada para enfrentar retos ambientales de l
 - Economía circular y aprovechamiento de residuos.
 - Gestión del agua y evaluación de impactos ambientales.
 
-## Explora y colabora
+## Investigación y recursos
 
-- [Noticias y proyectos del laboratorio en CONECTA](https://conecta.tec.mx/es/noticias/etiqueta/laboratorio-de-sostenibilidad-y-cambio-clim%C3%A1tico)
-- [Guía para contribuir en GitHub](https://github.com/gitLSCC/.github/blob/main/CONTRIBUTING.md)
+Conforme estén disponibles para consulta pública, enlazaremos aquí los repositorios del laboratorio.
+
+- **Proyectos de investigación.** Código de análisis, resultados reproducibles y referencias a los datos de cada estudio.
+- **Métodos y protocolos.** Procedimientos, documentación y ejemplos que puedan reutilizarse en distintos estudios.
+- **Herramientas y plantillas.** Software y recursos para preparar análisis y comunicar resultados.
+
+Consulta las [noticias y proyectos del LSCC en CONECTA](https://conecta.tec.mx/es/noticias/etiqueta/laboratorio-de-sostenibilidad-y-cambio-clim%C3%A1tico).
+
+## Colabora
+
+- [Guía de contribución en GitHub](https://github.com/gitLSCC/.github/blob/main/CONTRIBUTING.md)
 - [Sugerencias o correcciones para esta portada](https://github.com/gitLSCC/.github/issues/new/choose)

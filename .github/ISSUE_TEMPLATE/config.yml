@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Reportar un problema de seguridad en privado
+    url: https://github.com/gitLSCC/.github/blob/main/SECURITY.md
+    about: Consulta los canales de reporte privado para cada repositorio.

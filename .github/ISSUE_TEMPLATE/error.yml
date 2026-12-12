@@ -1,0 +1,18 @@
+name: Reportar un problema
+description: Documenta un error en código, resultados, plantillas o documentación.
+title: "[Error] "
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: ¿Qué ocurrió?
+      description: Incluye el enlace o nombre del archivo afectado y el resultado que esperabas.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: Pasos para reproducirlo
+      description: Indica los pasos y, si aplica, la versión, el entorno o el compilador. Usa ejemplos sin datos sensibles.
+    validations:
+      required: true

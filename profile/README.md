@@ -30,7 +30,7 @@ Consulta las [noticias y proyectos del LSCC en CONECTA](https://conecta.tec.mx/e
 - [Descargar el kit completo](https://raw.githubusercontent.com/gitLSCC/.github/main/profile/identidad/descargas/LSCC-Kit-completo.zip) — fondos, logos y mascota.
 - [Descargar fondos de escritorio](https://raw.githubusercontent.com/gitLSCC/.github/main/profile/identidad/descargas/LSCC-Fondos.zip) — 15 imágenes PNG en cinco resoluciones.
 - [Descargar logos](https://raw.githubusercontent.com/gitLSCC/.github/main/profile/identidad/descargas/LSCC-Logos.zip) — versiones azul y blanca en SVG y PNG.
-- [Descargar salvapantallas LSCC para Windows](https://github.com/gitLSCC/.github/releases/tag/salvapantallas-v1.0.0) — versión clásica y gota panorámica para varios monitores.
+- [Descargar salvapantallas LSCC para Windows](https://github.com/gitLSCC/.github/releases) — versión clásica y gota panorámica para varios monitores.
 
 ## Colabora
 

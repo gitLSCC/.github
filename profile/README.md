@@ -25,6 +25,12 @@ Conforme estén disponibles para consulta pública, enlazaremos aquí los reposi
 
 Consulta las [noticias y proyectos del LSCC en CONECTA](https://conecta.tec.mx/es/noticias/etiqueta/laboratorio-de-sostenibilidad-y-cambio-clim%C3%A1tico).
 
+## Identidad visual
+
+- [Descargar el kit completo](https://raw.githubusercontent.com/gitLSCC/.github/main/profile/identidad/descargas/LSCC-Kit-completo.zip) — fondos, logos y mascota.
+- [Descargar fondos de escritorio](https://raw.githubusercontent.com/gitLSCC/.github/main/profile/identidad/descargas/LSCC-Fondos.zip) — 15 imágenes PNG en cinco resoluciones.
+- [Descargar logos](https://raw.githubusercontent.com/gitLSCC/.github/main/profile/identidad/descargas/LSCC-Logos.zip) — versiones azul y blanca en SVG y PNG.
+
 ## Colabora
 
 - [Guía de contribución en GitHub](https://github.com/gitLSCC/.github/blob/main/CONTRIBUTING.md)
